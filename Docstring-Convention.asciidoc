@@ -8,8 +8,8 @@
   B : <Variable Type>
     <Variable Description>.
       Ex) <Optional Example of Variable Shape, Formatting, Etc.>.
-  
-  Retruns:
+ 
+  Returns:
   -----------
   C : <Variable Type>
     <Variable Description> in <Unit Abbreviation/Symbols> (<Unit In Spoken English>).
