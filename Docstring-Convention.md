@@ -1,4 +1,4 @@
-'''
+```py
   <Function/Class Description>.
 
   Parameters:
@@ -13,4 +13,4 @@
   -----------
   C : <Variable Type>
     <Variable Description> in <Unit Abbreviation/Symbols> (<Unit In Spoken English>).
-  '''
+```
